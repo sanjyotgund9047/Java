@@ -1,0 +1,14 @@
+public class CharacterThroughCommand
+{
+	public static void main(String[] args)
+	{
+		char ch = args[0].charAt(0);
+		System.out.println("ch value is :"+ch);
+	}
+}
+
+/*
+Output:
+java -cp Class CharacterThroughCommand "Java"
+ch value is :J
+*/
